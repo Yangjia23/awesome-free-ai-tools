@@ -2,16 +2,16 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-free-ai-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-62-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-64-orange.svg)]()
 
-> Free AI tools: 62 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
+> Free AI tools: 64 free AI tools that are not chatbots - image, video, audio, writing and study tools with a genuine free plan and no credit card. Entries verified before listing, one line each.
 
 ## Why This List
-Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 62 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
+Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 64 free AI tools for images, video, audio, writing and study, each with a genuine free plan and no credit card needed. Every entry is verified before listing.
 
 ## Contents
-- [Images](#images) (10)
-- [Video and Audio](#video-and-audio) (37)
+- [Images](#images) (11)
+- [Video and Audio](#video-and-audio) (38)
 - [Writing and Study](#writing-and-study) (15)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -30,6 +30,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Kairval](https://kairval.com/) | Generate images and videos across 15+ AI models in the browser - free plan with 50 credits a month, no sign-up or card needed |
 | [Offlane AI](https://offlaneai.com) | 50 free AI tools that run in your browser - background removal, upscaling, transcription and more, no account |
 | [Tripo AI](https://www.tripo3d.ai/) | Turn text or images into 3D models, free plan with 200 credits a month and no card needed |
+| [Image Canvas](https://github.com/haelo-labs/image-canvas) | Turn photos into layers and reframe shots in 3D in the browser, free and open source, AI edits need your own Gemini key |
 ## Video and Audio
 | Tool | What it does |
 | --- | --- |
@@ -70,6 +71,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Clueso](https://clueso.ai/) | Turn recordings into polished videos and docs with AI, free plan with 10 minutes of video exports a month |
 | [Fish Audio](https://fish.audio/) | Realistic AI voices and voice cloning, free plan with 8,000 credits a month and no card needed |
 | [AudioEditor.cc](https://audioeditor.cc) | Free online audio editor with 108 tools - trim, convert, remove vocals and reduce noise in the browser, no sign-up and no usage cap |
+| [Audio Edit Lab](https://audioeditlab.com/) | 41 free in-browser audio tools - slowed and reverb, BPM and key finder, visualizer and more, no sign-up and no watermark |
 ## Writing and Study
 
 | Tool | What it does |
