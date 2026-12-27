@@ -92,6 +92,7 @@ Most free AI tool lists are SEO spam full of trials. This list keeps it simple: 
 | [Publishr](https://github.com/CancelYourSaas/publishr-mcp) | Free open-source MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify and HubSpot |
 | [Runable](https://runable.com/) | AI workspace that builds websites, slides, images and docs from prompts, free plan with 1,500 credits a day and no card |
 | [Manus](https://manus.im/) | General AI agent that researches, builds and delivers finished work, free plan with 300 credits a day |
+| [Sofia](https://www.sofia-post.com/en) | Write captions from photos and schedule four posts per network each month for free |
 
 ## Related Lists
 
